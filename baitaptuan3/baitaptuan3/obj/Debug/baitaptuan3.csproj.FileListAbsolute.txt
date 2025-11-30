@@ -1,0 +1,10 @@
+D:\baitaptuan3\baitaptuan3\bin\Debug\baitaptuan3.exe.config
+D:\baitaptuan3\baitaptuan3\bin\Debug\baitaptuan3.exe
+D:\baitaptuan3\baitaptuan3\bin\Debug\baitaptuan3.pdb
+D:\baitaptuan3\baitaptuan3\obj\Debug\baitaptuan3.csproj.AssemblyReference.cache
+D:\baitaptuan3\baitaptuan3\obj\Debug\baitaptuan3.Form1.resources
+D:\baitaptuan3\baitaptuan3\obj\Debug\baitaptuan3.Properties.Resources.resources
+D:\baitaptuan3\baitaptuan3\obj\Debug\baitaptuan3.csproj.GenerateResource.cache
+D:\baitaptuan3\baitaptuan3\obj\Debug\baitaptuan3.csproj.CoreCompileInputs.cache
+D:\baitaptuan3\baitaptuan3\obj\Debug\baitaptuan3.exe
+D:\baitaptuan3\baitaptuan3\obj\Debug\baitaptuan3.pdb
